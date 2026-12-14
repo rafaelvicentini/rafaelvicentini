@@ -1,11 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img width="100%" src="./assets/banner-light.svg" alt="Rafael Maria Iamin — AI Engineering, Python e desenvolvimento de software">
+  <img width="100%" src="./assets/banner-light.svg" alt="Rafael Maria Iamin — AI Engineering, agentes de IA, Python e segurança defensiva">
 </picture>
 
-## Sobre mim
+Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Python**. Meu foco é a engenharia de IA, com interesse em segurança defensiva e perícia digital.
 
-Minha formação é em Ciência da Computação. Meu foco atual é **Engenharia de IA**, com Python como linguagem principal para desenvolver aplicações e construir meu portfólio.
+## Projetos
+
+**AIWatch Engineering** · Em desenvolvimento  
+Estou construindo um sistema que coordena agentes de IA. Um grafo define a ordem das tarefas e quais etapas dependem dos resultados anteriores.
+
+**[Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-)** · Python, Streamlit e SQLite  
+Criei este aplicativo em um projeto de extensão em Cuiabá. Pequenos empreendedores podem montar uma vitrine, receber pedidos pelo WhatsApp e acompanhar estoque e vendas pelo navegador.
 
 ## Atividade no GitHub
 
@@ -30,12 +36,6 @@ Minha formação é em Ciência da Computação. Meu foco atual é **Engenharia 
     <img width="100%" src="https://raw.githubusercontent.com/rafaelvicentini/rafaelvicentini/output/contributions-light.svg" alt="Calendário animado das contribuições de rafaelvicentini no GitHub">
   </picture>
 </a>
-
-## Projeto em destaque
-
-### [Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-)
-
-Aplicativo para pequenos empreendedores gerenciarem produtos, estoque e vendas e receberem pedidos pelo WhatsApp. Desenvolvi o projeto com **Python, Streamlit e SQLite** como parte de uma atividade de extensão em Cuiabá.
 
 ## Contato
 
