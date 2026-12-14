@@ -50,7 +50,7 @@ function render(data,dark) {
 
 async function github(path){
   const response=await fetch('https://api.github.com/repos/rafaelvicentini/'+path,{
-    headers:{Accept:'application/vnd.github+json'},
+    headers:{Authorization:'Bearer '+process.env.GITHUB_TOKEN,Accept:'application/vnd.github+json'},
     signal:AbortSignal.timeout(15000)
   })
   if(!response.ok) throw Error(path+' HTTP '+response.status)

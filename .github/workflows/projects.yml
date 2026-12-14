@@ -21,6 +21,8 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node .github/scripts/projects.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Validate and publish
         run: |
           python3 -c 'import xml.etree.ElementTree as ET; [ET.parse("assets/projects-"+theme+".svg") for theme in ("light","dark")]'
