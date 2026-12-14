@@ -1,0 +1,25 @@
+[
+  {
+    "title": "AIWatch Engineering",
+    "description": "Coordena tarefas e dependências entre agentes de IA.",
+    "tags": "Agentes de IA · Grafos"
+  },
+  {
+    "title": "GuardAI",
+    "description": "Revisa código com foco em segurança defensiva.",
+    "tags": "Hermes · Python · SQLite",
+    "repo": "guardai-defensivo"
+  },
+  {
+    "title": "Vitrine & Caixa",
+    "description": "Controla estoque, vendas e pedidos por WhatsApp.",
+    "tags": "Python · Streamlit · SQLite",
+    "repo": "-vitrine-caixa-"
+  },
+  {
+    "title": "Desafio Phishing",
+    "description": "Ensina a reconhecer sinais de fraude em alertas.",
+    "tags": "DIO · Segurança defensiva",
+    "repo": "cibersecurity-desafio-phishing"
+  }
+]

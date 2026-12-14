@@ -5,14 +5,6 @@
 
 Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Python**. Meu foco é a engenharia de IA, com interesse em segurança defensiva e perícia digital.
 
-## Projetos
-
-**AIWatch Engineering** · Em desenvolvimento  
-Estou construindo um sistema que coordena agentes de IA. Um grafo define a ordem das tarefas e quais etapas dependem dos resultados anteriores.
-
-**[Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-)** · Python, Streamlit e SQLite  
-Criei este aplicativo em um projeto de extensão em Cuiabá. Pequenos empreendedores podem montar uma vitrine, receber pedidos pelo WhatsApp e acompanhar estoque e vendas pelo navegador.
-
 ## Atividade no GitHub
 
 <div align="center">
@@ -36,6 +28,13 @@ Criei este aplicativo em um projeto de extensão em Cuiabá. Pequenos empreended
     <img width="100%" src="https://raw.githubusercontent.com/rafaelvicentini/rafaelvicentini/output/contributions-light.svg" alt="Calendário animado das contribuições de rafaelvicentini no GitHub">
   </picture>
 </a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <img width="100%" src="./assets/projects-light.svg" alt="Projetos de Rafael. AIWatch Engineering em desenvolvimento, GuardAI, Vitrine e Caixa e Desafio Phishing. Estrelas, data do último push em UTC e linguagens conforme disponíveis no GitHub.">
+</picture>
+
+**Código** · [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) · [Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-) · [Desafio Phishing](https://github.com/rafaelvicentini/cibersecurity-desafio-phishing)
 
 ## Contato
 
