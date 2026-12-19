@@ -9,6 +9,11 @@ Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Pytho
 
 <div align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rafaelvicentini&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt_BR">
+    <img width="78%" src="https://streak-stats.demolab.com/?user=rafaelvicentini&amp;theme=default&amp;hide_border=true&amp;locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência de dias com contribuições">
+  </picture>
+  <br>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github_dark">
     <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github" alt="Histórico de atividade de rafaelvicentini no GitHub">
   </picture>
@@ -35,6 +40,25 @@ Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Pytho
 </picture>
 
 **Código** · [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) · [Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-) · [Desafio Phishing](https://github.com/rafaelvicentini/cibersecurity-desafio-phishing)
+
+## Tech Stack
+
+| Categoria | Tecnologias |
+| --- | --- |
+| Linguagens | ![Python e Java](https://skillicons.dev/icons?i=python,java) |
+| Aplicações web | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="48" alt="Streamlit"> |
+| Banco de dados | ![SQLite](https://skillicons.dev/icons?i=sqlite) |
+| Versionamento e automação | ![Git, GitHub e GitHub Actions](https://skillicons.dev/icons?i=git,github,githubactions) |
+| Sistemas e segurança | ![Linux e Kali Linux](https://skillicons.dev/icons?i=linux,kali) |
+
+## AI/ML Expertise
+
+| Competência | Aplicação | Projeto ou etapa |
+| --- | --- | --- |
+| Engenharia de prompts | Definir o papel do agente, suas instruções e o formato das respostas | [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) |
+| Orquestração de agentes | Organizar tarefas e coordenar a execução de agentes em um grafo | AIWatch Engineering · em desenvolvimento |
+| IA para segurança defensiva | Orientar a análise de mensagens suspeitas e sugerir medidas de proteção | [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) |
+| Aprendizado de máquina | Estudar classificação e avaliação de modelos com dados em Python | Em estudo |
 
 ## Contato
 
