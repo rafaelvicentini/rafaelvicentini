@@ -3,20 +3,12 @@
   <img width="100%" src="./assets/banner-light.svg" alt="Rafael Maria Iamin — AI Engineering, agentes de IA, Python e segurança defensiva">
 </picture>
 
-Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Python**. Meu foco é a engenharia de IA, com interesse em segurança defensiva e perícia digital.
-
-## Atividade no GitHub
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rafaelvicentini&amp;theme=tokyonight&amp;hide_border=true&amp;locale=pt_BR">
-    <img width="78%" src="https://streak-stats.demolab.com/?user=rafaelvicentini&amp;theme=default&amp;hide_border=true&amp;locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência de dias com contribuições">
+    <img width="95%" src="https://streak-stats.demolab.com/?user=rafaelvicentini&amp;theme=default&amp;hide_border=true&amp;locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência de dias com contribuições">
   </picture>
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github_dark">
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github" alt="Histórico de atividade de rafaelvicentini no GitHub">
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rafaelvicentini&amp;theme=github_dark">
     <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rafaelvicentini&amp;theme=github" alt="Estatísticas públicas do GitHub">
@@ -41,6 +33,10 @@ Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Pytho
 
 **Código** · [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) · [Vitrine & Caixa](https://github.com/rafaelvicentini/-vitrine-caixa-) · [Desafio Phishing](https://github.com/rafaelvicentini/cibersecurity-desafio-phishing)
 
+## Sobre mim
+
+Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Python**. Meu foco é a engenharia de IA, com interesse em segurança defensiva e perícia digital.
+
 ## Tech Stack
 
 | Categoria | Tecnologias |
@@ -59,6 +55,13 @@ Sou formado em **Ciência da Computação** e desenvolvo aplicações em **Pytho
 | Orquestração de agentes | Organizar tarefas e coordenar a execução de agentes em um grafo | AIWatch Engineering · em desenvolvimento |
 | IA para segurança defensiva | Orientar a análise de mensagens suspeitas e sugerir medidas de proteção | [GuardAI](https://github.com/rafaelvicentini/guardai-defensivo) |
 | Aprendizado de máquina | Estudar classificação e avaliação de modelos com dados em Python | Em estudo |
+
+## Atividade no GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github_dark">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelvicentini&amp;theme=github" alt="Histórico de atividade de rafaelvicentini no GitHub">
+</picture>
 
 ## Contato
 
